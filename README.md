@@ -14,18 +14,11 @@ Sou apaixonada por tecnologia e gosto de compartilhar o que aprendo — aqui no 
 
 ### 🌐 Contato
 
-<p>
-  <a href="https://instagram.com/SEU_INSTAGRAM">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+
   <a href="https://linkedin.com/in/SEU_LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="angelica.feitosa101@gmail.com"/>
-  </a>
-</p>
-
+  
 ---
 
 ### 💻 Linguagens e Tecnologias
