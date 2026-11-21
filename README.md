@@ -22,7 +22,7 @@ Sou apaixonada por tecnologia e gosto de compartilhar o que aprendo — aqui no 
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="angelica.feitosa101@gmail.com"/>
   </a>
 </p>
 
