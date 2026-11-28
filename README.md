@@ -53,18 +53,6 @@ Sou apaixonada por tecnologia e gosto de compartilhar o que aprendo — aqui no 
 <img align="center" alt="Photoshop" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg">
 </div>
 
-### 📊 Estatísticas
-
-<p>
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Angelfeitosa&show_icons=true&theme=tokyonight&locale=pt-br&include_all_commits=true" alt="Estatísticas do GitHub"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Angelfeitosa&layout=compact&theme=tokyonight&locale=pt-br&langs_count=8" alt="Linguagens mais usadas"/>
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=Angelfeitosa&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições"/>
-</p>
----
-
 ### 🚀 No momento
 
 - 🔭 Trabalhando em automação
