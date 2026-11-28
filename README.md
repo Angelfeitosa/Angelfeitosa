@@ -7,7 +7,7 @@
 ### Estudante do curso de Ciências da Computação na Faculdade Impacta Tecnologia (FIT).
 
 Tenho interesse em desenvolvimento web e desenvolvimento de software, unindo conhecimentos de programação e design digital para criar soluções funcionais e intuitivas.
-Atualmente aprimoro minhas habilidades em Python, java, JavaScript, Tapyscript, banco de dados e tecnologias avançadas relacionadas ao desenvolvimento de aplicações.
+Atualmente aprimoro minhas habilidades em tecnologias avançadas, relacionadas ao desenvolvimento de aplicações.
 Estou em processo de aprendizagem consolidando uma carreira em desenvolvimento Full Stack, sou estagiaria em Desenvolvimento de sistemas e automação na BITI9.
 
 Sou apaixonada por tecnologia e gosto de compartilhar o que aprendo — aqui no GitHub 
