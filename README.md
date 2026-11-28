@@ -10,7 +10,7 @@ Tenho interesse em desenvolvimento web e desenvolvimento de software, unindo con
 Atualmente aprimoro minhas habilidades em tecnologias avançadas, relacionadas ao desenvolvimento de aplicações.
 Estou em processo de aprendizagem consolidando uma carreira em desenvolvimento Full Stack, sou estagiaria em Desenvolvimento de sistemas e automação na BITI9.
 
-Sou apaixonado por tecnologia e gosto de compartilhar o que aprendo — aqui no GitHub 
+Sou apaixonada por tecnologia e gosto de compartilhar o que aprendo — aqui no GitHub 
 
 ### 🌐 Contato
 
